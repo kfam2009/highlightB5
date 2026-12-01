@@ -47,7 +47,7 @@ DEFAULT_CONFIG = {
     "stop_after_last": True,         # termino el ultimo partido del dia en esa cancha: parar en vez de seguir
     "previa": True,                  # buscar himnos y saludo antes del primer lanzamiento
     "denoise": False,                # sacar el ruido de fondo del audio al exportar
-    "fixture": "",  # nombres de los partidos (highlight/fixtures/)
+    "fixture": "b5_worldcup_2026.json",  # nombres de los partidos (highlight/fixtures/)
 }
 
 

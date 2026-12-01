@@ -1,0 +1,491 @@
+{
+ "name": "Baseball5 World Cup · Carolina 2026",
+ "utc_offset": -4,
+ "fields": [
+  "Roberto Clemente",
+  "Ciudad de Gigantes"
+ ],
+ "note": "Horarios en hora de Puerto Rico (UTC-4; en Argentina +1 h). Play-offs (11 al 13/12): los horarios no estan publicados, son estimados con los turnos de la fase de grupos; equipos y horas se corrigen en el panel.",
+ "games": [
+  {
+   "n": 1,
+   "date": "2026-12-08",
+   "field": "Roberto Clemente",
+   "time": "19:45",
+   "away": "South Africa",
+   "home": "Puerto Rico"
+  },
+  {
+   "n": 2,
+   "date": "2026-12-09",
+   "field": "Roberto Clemente",
+   "time": "09:30",
+   "away": "Korea",
+   "home": "Tunisia"
+  },
+  {
+   "n": 3,
+   "date": "2026-12-09",
+   "field": "Ciudad de Gigantes",
+   "time": "10:30",
+   "away": "USA",
+   "home": "Cuba"
+  },
+  {
+   "n": 4,
+   "date": "2026-12-09",
+   "field": "Roberto Clemente",
+   "time": "11:00",
+   "away": "Hong Kong China",
+   "home": "Japan"
+  },
+  {
+   "n": 5,
+   "date": "2026-12-09",
+   "field": "Ciudad de Gigantes",
+   "time": "12:00",
+   "away": "Mexico",
+   "home": "Turkiye"
+  },
+  {
+   "n": 6,
+   "date": "2026-12-09",
+   "field": "Roberto Clemente",
+   "time": "12:30",
+   "away": "Thailand",
+   "home": "Argentina"
+  },
+  {
+   "n": 7,
+   "date": "2026-12-09",
+   "field": "Ciudad de Gigantes",
+   "time": "15:00",
+   "away": "Kenya",
+   "home": "France"
+  },
+  {
+   "n": 8,
+   "date": "2026-12-09",
+   "field": "Roberto Clemente",
+   "time": "15:30",
+   "away": "Chinese Taipei",
+   "home": "South Africa"
+  },
+  {
+   "n": 9,
+   "date": "2026-12-09",
+   "field": "Ciudad de Gigantes",
+   "time": "16:30",
+   "away": "Japan",
+   "home": "Mexico"
+  },
+  {
+   "n": 10,
+   "date": "2026-12-09",
+   "field": "Roberto Clemente",
+   "time": "17:00",
+   "away": "Turkiye",
+   "home": "Hong Kong China"
+  },
+  {
+   "n": 11,
+   "date": "2026-12-09",
+   "field": "Ciudad de Gigantes",
+   "time": "18:00",
+   "away": "Cuba",
+   "home": "Korea"
+  },
+  {
+   "n": 12,
+   "date": "2026-12-09",
+   "field": "Roberto Clemente",
+   "time": "18:30",
+   "away": "Puerto Rico",
+   "home": "Spain"
+  },
+  {
+   "n": 13,
+   "date": "2026-12-10",
+   "field": "Ciudad de Gigantes",
+   "time": "09:00",
+   "away": "Argentina",
+   "home": "Kenya"
+  },
+  {
+   "n": 14,
+   "date": "2026-12-10",
+   "field": "Roberto Clemente",
+   "time": "09:30",
+   "away": "Hong Kong China",
+   "home": "Mexico"
+  },
+  {
+   "n": 15,
+   "date": "2026-12-10",
+   "field": "Ciudad de Gigantes",
+   "time": "10:30",
+   "away": "France",
+   "home": "Thailand"
+  },
+  {
+   "n": 16,
+   "date": "2026-12-10",
+   "field": "Roberto Clemente",
+   "time": "11:00",
+   "away": "Korea",
+   "home": "USA"
+  },
+  {
+   "n": 17,
+   "date": "2026-12-10",
+   "field": "Ciudad de Gigantes",
+   "time": "12:00",
+   "away": "Spain",
+   "home": "Chinese Taipei"
+  },
+  {
+   "n": 18,
+   "date": "2026-12-10",
+   "field": "Roberto Clemente",
+   "time": "12:30",
+   "away": "Tunisia",
+   "home": "Cuba"
+  },
+  {
+   "n": 19,
+   "date": "2026-12-10",
+   "field": "Ciudad de Gigantes",
+   "time": "15:00",
+   "away": "Turkiye",
+   "home": "Japan"
+  },
+  {
+   "n": 20,
+   "date": "2026-12-10",
+   "field": "Roberto Clemente",
+   "time": "15:30",
+   "away": "Kenya",
+   "home": "Thailand"
+  },
+  {
+   "n": 21,
+   "date": "2026-12-10",
+   "field": "Ciudad de Gigantes",
+   "time": "16:30",
+   "away": "South Africa",
+   "home": "Spain"
+  },
+  {
+   "n": 22,
+   "date": "2026-12-10",
+   "field": "Roberto Clemente",
+   "time": "17:00",
+   "away": "Argentina",
+   "home": "France"
+  },
+  {
+   "n": 23,
+   "date": "2026-12-10",
+   "field": "Ciudad de Gigantes",
+   "time": "18:00",
+   "away": "USA",
+   "home": "Tunisia"
+  },
+  {
+   "n": 24,
+   "date": "2026-12-10",
+   "field": "Roberto Clemente",
+   "time": "18:30",
+   "away": "Chinese Taipei",
+   "home": "Puerto Rico"
+  },
+  {
+   "n": 25,
+   "date": "2026-12-11",
+   "field": "Ciudad de Gigantes",
+   "time": "09:00",
+   "away": "D3",
+   "home": "B2",
+   "estimated": true
+  },
+  {
+   "n": 26,
+   "date": "2026-12-11",
+   "field": "Roberto Clemente",
+   "time": "09:30",
+   "away": "B3",
+   "home": "D2",
+   "estimated": true
+  },
+  {
+   "n": 27,
+   "date": "2026-12-11",
+   "field": "Ciudad de Gigantes",
+   "time": "10:30",
+   "away": "C3",
+   "home": "A2",
+   "estimated": true
+  },
+  {
+   "n": 28,
+   "date": "2026-12-11",
+   "field": "Roberto Clemente",
+   "time": "11:00",
+   "away": "A3",
+   "home": "C2",
+   "estimated": true
+  },
+  {
+   "n": 29,
+   "date": "2026-12-11",
+   "field": "Ciudad de Gigantes",
+   "time": "12:00",
+   "away": "A4",
+   "home": "C1",
+   "estimated": true
+  },
+  {
+   "n": 30,
+   "date": "2026-12-11",
+   "field": "Roberto Clemente",
+   "time": "12:30",
+   "away": "C4",
+   "home": "A1",
+   "estimated": true
+  },
+  {
+   "n": 31,
+   "date": "2026-12-11",
+   "field": "Ciudad de Gigantes",
+   "time": "15:00",
+   "away": "B4",
+   "home": "D1",
+   "estimated": true
+  },
+  {
+   "n": 32,
+   "date": "2026-12-11",
+   "field": "Roberto Clemente",
+   "time": "15:30",
+   "away": "D4",
+   "home": "B1",
+   "estimated": true
+  },
+  {
+   "n": 33,
+   "date": "2026-12-11",
+   "field": "Ciudad de Gigantes",
+   "time": "16:30",
+   "away": "Loser Gm 29",
+   "home": "Loser Gm 25",
+   "estimated": true
+  },
+  {
+   "n": 34,
+   "date": "2026-12-11",
+   "field": "Roberto Clemente",
+   "time": "17:00",
+   "away": "Loser Gm 30",
+   "home": "Loser Gm 26",
+   "estimated": true
+  },
+  {
+   "n": 35,
+   "date": "2026-12-11",
+   "field": "Ciudad de Gigantes",
+   "time": "18:00",
+   "away": "Loser Gm 31",
+   "home": "Loser Gm 27",
+   "estimated": true
+  },
+  {
+   "n": 36,
+   "date": "2026-12-11",
+   "field": "Roberto Clemente",
+   "time": "18:30",
+   "away": "Loser Gm 32",
+   "home": "Loser Gm 28",
+   "estimated": true
+  },
+  {
+   "n": 37,
+   "date": "2026-12-12",
+   "field": "Ciudad de Gigantes",
+   "time": "09:00",
+   "away": "Winner Gm 30",
+   "home": "Winner Gm 26",
+   "estimated": true
+  },
+  {
+   "n": 38,
+   "date": "2026-12-12",
+   "field": "Roberto Clemente",
+   "time": "09:30",
+   "away": "Winner Gm 32",
+   "home": "Winner Gm 28",
+   "estimated": true
+  },
+  {
+   "n": 39,
+   "date": "2026-12-12",
+   "field": "Ciudad de Gigantes",
+   "time": "10:30",
+   "away": "Winner Gm 31",
+   "home": "Winner Gm 27",
+   "estimated": true
+  },
+  {
+   "n": 40,
+   "date": "2026-12-12",
+   "field": "Roberto Clemente",
+   "time": "11:00",
+   "away": "Winner Gm 29",
+   "home": "Winner Gm 25",
+   "estimated": true
+  },
+  {
+   "n": 41,
+   "date": "2026-12-12",
+   "field": "Ciudad de Gigantes",
+   "time": "12:00",
+   "away": "Loser Gm 36",
+   "home": "Loser Gm 34",
+   "estimated": true
+  },
+  {
+   "n": 42,
+   "date": "2026-12-12",
+   "field": "Roberto Clemente",
+   "time": "12:30",
+   "away": "Winner Gm 36",
+   "home": "Winner Gm 34",
+   "estimated": true
+  },
+  {
+   "n": 43,
+   "date": "2026-12-12",
+   "field": "Ciudad de Gigantes",
+   "time": "15:00",
+   "away": "Loser Gm 35",
+   "home": "Loser Gm 33",
+   "estimated": true
+  },
+  {
+   "n": 44,
+   "date": "2026-12-12",
+   "field": "Roberto Clemente",
+   "time": "15:30",
+   "away": "Winner Gm 35",
+   "home": "Winner Gm 33",
+   "estimated": true
+  },
+  {
+   "n": 45,
+   "date": "2026-12-12",
+   "field": "Ciudad de Gigantes",
+   "time": "16:30",
+   "away": "Loser Gm 38",
+   "home": "Loser Gm 37",
+   "estimated": true
+  },
+  {
+   "n": 46,
+   "date": "2026-12-12",
+   "field": "Roberto Clemente",
+   "time": "17:00",
+   "away": "Loser Gm 40",
+   "home": "Loser Gm 39",
+   "estimated": true
+  },
+  {
+   "n": 47,
+   "date": "2026-12-12",
+   "field": "Ciudad de Gigantes",
+   "time": "18:00",
+   "away": "Winner Gm 38",
+   "home": "Winner Gm 37",
+   "estimated": true
+  },
+  {
+   "n": 48,
+   "date": "2026-12-12",
+   "field": "Roberto Clemente",
+   "time": "18:30",
+   "away": "Winner Gm 40",
+   "home": "Winner Gm 39",
+   "estimated": true
+  },
+  {
+   "n": 49,
+   "date": "2026-12-13",
+   "field": "Ciudad de Gigantes",
+   "time": "09:00",
+   "away": "Loser Gm 43",
+   "home": "Loser Gm 41",
+   "estimated": true
+  },
+  {
+   "n": 50,
+   "date": "2026-12-13",
+   "field": "Roberto Clemente",
+   "time": "09:30",
+   "away": "Winner Gm 43",
+   "home": "Winner Gm 41",
+   "estimated": true
+  },
+  {
+   "n": 51,
+   "date": "2026-12-13",
+   "field": "Ciudad de Gigantes",
+   "time": "10:30",
+   "away": "Loser Gm 44",
+   "home": "Loser Gm 42",
+   "estimated": true
+  },
+  {
+   "n": 52,
+   "date": "2026-12-13",
+   "field": "Roberto Clemente",
+   "time": "11:00",
+   "away": "Winner Gm 44",
+   "home": "Winner Gm 42",
+   "estimated": true
+  },
+  {
+   "n": 53,
+   "date": "2026-12-13",
+   "field": "Ciudad de Gigantes",
+   "time": "12:00",
+   "away": "Loser Gm 46",
+   "home": "Loser Gm 45",
+   "estimated": true
+  },
+  {
+   "n": 54,
+   "date": "2026-12-13",
+   "field": "Roberto Clemente",
+   "time": "12:30",
+   "away": "Winner Gm 46",
+   "home": "Winner Gm 45",
+   "estimated": true
+  },
+  {
+   "n": 55,
+   "date": "2026-12-13",
+   "field": "Roberto Clemente",
+   "time": "15:30",
+   "away": "Loser Gm 48",
+   "home": "Loser Gm 47",
+   "estimated": true
+  },
+  {
+   "n": 56,
+   "date": "2026-12-13",
+   "field": "Roberto Clemente",
+   "time": "17:00",
+   "away": "Winner Gm 48",
+   "home": "Winner Gm 47",
+   "estimated": true
+  }
+ ]
+}
