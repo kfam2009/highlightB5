@@ -1,0 +1,9 @@
+{
+  "name": "wbsc_b5",
+  "description": "Baseball5, grafico WBSC (Youth Baseball5 World Cup): marcador abajo a la derecha con carreras en recuadro dorado, puntos de sets ganados, OUTS con dos circulos y la entrada con ▲/▼. Calibrado con Chinese Taipei vs Cuba.",
+  "sport": "baseball5",
+  "crop": {"x": 0.84375, "y": 0.77778, "w": 0.125, "h": 0.16667},
+  "crop_size": [160, 120],
+  "fps": 4,
+  "innings": 5
+}
